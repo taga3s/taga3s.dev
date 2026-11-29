@@ -208,7 +208,7 @@ catalogs:
       version: 26.6.11
     '@types/react':
       specifier: ^19.2.17
-      version: 19.3.0
+      version: 19.3.3
     '@types/react-dom':
       specifier: ^19.2.3
       version: 19.3.0
@@ -328,7 +328,7 @@ importers:
         version: 26.6.11
       '@types/react':
         specifier: 'catalog:'
-        version: 19.3.0
+        version: 19.3.3
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -386,7 +386,7 @@ importers:
         version: 3.1.1(supports-color@10.2.2)
       '@mermaid-js/mermaid-cli':
         specifier: 'catalog:'
-        version: 12.2.0(@babel/template@7.29.7)(@types/react@19.3.0)(puppeteer@25.12.0)(tailwindcss@3.4.19(yaml@2.9.0))
+        version: 12.2.0(@babel/template@7.29.7)(@types/react@19.3.3)(puppeteer@25.12.0)(tailwindcss@3.4.19(yaml@2.9.0))
       '@shikijs/langs':
         specifier: 'catalog:'
         version: 4.5.0
@@ -407,10 +407,10 @@ importers:
         version: 26.6.11
       '@types/react':
         specifier: 'catalog:'
-        version: 19.3.0
+        version: 19.3.3
       '@types/react-dom':
         specifier: 'catalog:'
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@types/unist':
         specifier: 'catalog:'
         version: 3.0.3
@@ -2051,8 +2051,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -5129,12 +5129,12 @@ snapshots:
       mermaid: 12.3.0
     optional: true
 
-  '@mermaid-js/mermaid-cli@12.2.0(@babel/template@7.29.7)(@types/react@19.3.0)(puppeteer@25.12.0)(tailwindcss@3.4.19(yaml@2.9.0))':
+  '@mermaid-js/mermaid-cli@12.2.0(@babel/template@7.29.7)(@types/react@19.3.3)(puppeteer@25.12.0)(tailwindcss@3.4.19(yaml@2.9.0))':
     dependencies:
       '@fontsource-variable/recursive': 5.3.0
       '@fontsource/open-sans': 5.3.0
       '@fortawesome/fontawesome-free': 7.3.1
-      '@mermaid-js/mermaid-zenuml': 1.0.1(@babel/template@7.29.7)(@types/react@19.3.0)(mermaid@12.3.0)(tailwindcss@3.4.19(yaml@2.9.0))
+      '@mermaid-js/mermaid-zenuml': 1.0.1(@babel/template@7.29.7)(@types/react@19.3.3)(mermaid@12.3.0)(tailwindcss@3.4.19(yaml@2.9.0))
       chalk: 6.0.1
       commander: 15.1.0
       import-meta-resolve: 4.2.0
@@ -5151,9 +5151,9 @@ snapshots:
       - playwright-core
       - tailwindcss
 
-  '@mermaid-js/mermaid-zenuml@1.0.1(@babel/template@7.29.7)(@types/react@19.3.0)(mermaid@12.3.0)(tailwindcss@3.4.19(yaml@2.9.0))':
+  '@mermaid-js/mermaid-zenuml@1.0.1(@babel/template@7.29.7)(@types/react@19.3.3)(mermaid@12.3.0)(tailwindcss@3.4.19(yaml@2.9.0))':
     dependencies:
-      '@zenuml/core': 3.50.1(@babel/template@7.29.7)(@types/react@19.3.0)(tailwindcss@3.4.19(yaml@2.9.0))
+      '@zenuml/core': 3.50.1(@babel/template@7.29.7)(@types/react@19.3.3)(tailwindcss@3.4.19(yaml@2.9.0))
       mermaid: 12.3.0
     transitivePeerDependencies:
       - '@babel/core'
@@ -5812,11 +5812,11 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -6142,7 +6142,7 @@ snapshots:
   '@yuku-toolchain/win32-x64@0.27.0':
     optional: true
 
-  '@zenuml/core@3.50.1(@babel/template@7.29.7)(@types/react@19.3.0)(tailwindcss@3.4.19(yaml@2.9.0))':
+  '@zenuml/core@3.50.1(@babel/template@7.29.7)(@types/react@19.3.3)(tailwindcss@3.4.19(yaml@2.9.0))':
     dependencies:
       '@floating-ui/react': 0.27.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@headlessui/react': 2.2.10(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -6154,7 +6154,7 @@ snapshots:
       dompurify: 3.4.17
       highlight.js: 11.12.0
       html-to-image: 1.11.13
-      jotai: 2.20.3(@babel/template@7.29.7)(@types/react@19.3.0)(react@19.3.1)
+      jotai: 2.20.3(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1)
       marked: 4.3.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -6997,10 +6997,10 @@ snapshots:
 
   jose@6.2.18: {}
 
-  jotai@2.20.3(@babel/template@7.29.7)(@types/react@19.3.0)(react@19.3.1):
+  jotai@2.20.3(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1):
     optionalDependencies:
       '@babel/template': 7.29.7
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       react: 19.3.1
 
   js-tokens@4.0.0: {}
