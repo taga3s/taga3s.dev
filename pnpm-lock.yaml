@@ -236,7 +236,7 @@ catalogs:
       version: 4.13.23
     jose:
       specifier: ^6.2.2
-      version: 6.2.18
+      version: 6.3.0
     puppeteer:
       specifier: ^25.0.0
       version: 25.12.0
@@ -502,7 +502,7 @@ importers:
         version: 4.13.23
       jose:
         specifier: 'catalog:'
-        version: 6.2.18
+        version: 6.3.0
     devDependencies:
       '@cloudflare/workers-types':
         specifier: 'catalog:'
@@ -3242,8 +3242,8 @@ packages:
     resolution: {integrity: sha512-/imKNG4EbWNrVjoNC/1H5/9GFy+tqjGBHCaSsN+P2RnPqjsLmv6UD3Ej+Kj8nBWaRAwyk7kK5ZUc+OEatnTR3A==}
     hasBin: true
 
-  jose@6.2.18:
-    resolution: {integrity: sha512-doV4thUwgkrycJH4yLeqwTGIIZphHl+pk7CPReuMIhYhncmgzdko85MaCG4YQFTxqMFr1/oEH32tZuKKovcDEg==}
+  jose@6.3.0:
+    resolution: {integrity: sha512-LlJZRLi7aBKfJWPFaikQ28HrxWWDU6a0j6zW0L/N+4rpZ5zdTWuf6QlBwGlsJufZuh/rajqt1Hx4JIZ6LaSqFg==}
 
   jotai@2.20.3:
     resolution: {integrity: sha512-N8L9FUbeGDP+0qNJw1FebOxt+5hk+jTOwUA2LlRE4C081jUcY6F1T/FSETp4DT2/INMtiSRZyNm2D+yZdzrSgA==}
@@ -6960,7 +6960,7 @@ snapshots:
 
   jiti@1.21.7: {}
 
-  jose@6.2.18: {}
+  jose@6.3.0: {}
 
   jotai@2.20.3(@babel/template@7.29.7)(@types/react@19.3.3)(react@19.3.1):
     optionalDependencies:
