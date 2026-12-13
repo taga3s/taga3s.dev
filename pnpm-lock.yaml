@@ -233,7 +233,7 @@ catalogs:
       version: 0.37.3
     hono:
       specifier: ^4.12.10
-      version: 4.13.23
+      version: 4.13.26
     jose:
       specifier: ^6.2.2
       version: 6.3.0
@@ -499,7 +499,7 @@ importers:
     dependencies:
       hono:
         specifier: 'catalog:'
-        version: 4.13.23
+        version: 4.13.26
       jose:
         specifier: 'catalog:'
         version: 6.3.0
@@ -2911,6 +2911,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -3165,8 +3166,8 @@ packages:
     resolution: {integrity: sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==}
     engines: {node: '>=12.0.0'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hookable@6.1.2:
@@ -6903,7 +6904,7 @@ snapshots:
 
   highlight.js@11.12.0: {}
 
-  hono@4.13.23: {}
+  hono@4.13.26: {}
 
   hookable@6.1.2: {}
 
